@@ -1,0 +1,20 @@
+# Lastenheft
+
+- Ich möchte eine Notiz vom Server laden
+- Ich möchte eine Notiz entschlüsseln
+- Ich möchte eine Notiz auf dem Server speichern, ohne dass der Inhalt dem Server bekannt ist
+- Ich möchte ein Chat-Fenster haben und verschlüsselt mit anderen Nutzern chatten, ohne dass der Server das mitbekommt
+- Ich möchte eine Notiz (teilweise) verschlüsseln
+- Ich möchte eine Notiz bearbeiten
+- Ich möchte Dateien auf dem Server speichern, ohne dass der Inhalt dem Server bekannt ist
+- Ich möchte Dateien verschlüsseln
+- Ich möchte Dateien entschlüsseln
+- Ich möchte Dateien und Notizen einfach teilen
+- Ich möchte teile von Notizen einfach teilen
+- Ich möchte eine Cross-Platform-Anwendung auf Desktop und Smartphone
+- Ich möchte die Dateien und Notizen auch optional offline verfügbar haben
+- Ich möchte eine Rescue-Strategie, falls ich ein Gerät oder Schlüssel verliere
+- Ich möchte geteilte Dokumente mit anderen Personen synchronisieren, ohne diese erneut zu teilen
+- Ich möchte einen eigenen Server hosten, um zu wissen, wo meine Daten sind
+- Ich möchte andere Storage-Anbieter verwenden können (Google Drive, Nextcloud ...) um günstig oder kostenlos Daten speichern zu können
+- Ich möchte öffentliche Links erstellen können, um Dateien und Notizen teilen zu können, jedoch nur mit dem Link zugriff auf die Daten haben (somit Server weiterhin kein Knowledge über Daten)
