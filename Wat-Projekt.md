@@ -9,5 +9,8 @@
 ## Doku
 In diesem Repo wird Dokumentation, Projektorganisation und CI gehandhabt. Nur spezifische Bugs als Issue im jeweiligen Repo.
 
+### Backend
+Swagger!!!
+
 ## Branches
 Main -> test -> dev -> feature
