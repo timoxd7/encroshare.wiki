@@ -8,6 +8,7 @@ Die gewünschte Anwendung soll das Problem lösen, eine sichere, asynchrone und 
 
 Spezifisch sollen folgende Punkte erfüllt werden:
 - Ich möchte eine Notiz vom Server laden
+- Ich möchte eine Notiz in einem eigenen Dateiformat enkodieren
 - Ich möchte eine Notiz entschlüsseln
 - Ich möchte eine Notiz auf dem Server speichern, ohne dass der Inhalt dem Server bekannt ist
 - Ich möchte ein Chat-Fenster haben und verschlüsselt mit anderen Nutzern chatten, ohne dass der Server das mitbekommt
