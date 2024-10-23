@@ -1,5 +1,12 @@
 # Lastenheft
 
+## Einleitung
+
+Die gewünschte Anwendung soll das Problem lösen, eine sichere, asynchrone und ortsunabhängige Kommunikation von Notizen und Daten zu ermöglichen. Ein Beispiel hierfür wäre eine Arzt-Patienten-Kommunikation, welche eine Kommunikation im Zero-Knowledge-Prinzip sicherstellen soll, dabei auch der Austausch der Daten ohne räumliche Nähe ermöglicht und dennoch die Daten auf keinem Server lesbar für Dritte ablegt oder während der Übertragung der Daten über eine geeignete Übertragungsmethode Informationen sowie Metadaten ausgelesen werden können.
+
+## Übersicht
+
+Spezifisch sollen folgende Punkte erfüllt werden:
 - Ich möchte eine Notiz vom Server laden
 - Ich möchte eine Notiz entschlüsseln
 - Ich möchte eine Notiz auf dem Server speichern, ohne dass der Inhalt dem Server bekannt ist
@@ -18,5 +25,7 @@
 - Ich möchte einen eigenen Server hosten, um zu wissen, wo meine Daten sind
 - Ich möchte andere Storage-Anbieter verwenden können (Google Drive, Nextcloud ...) um günstig oder kostenlos Daten speichern zu können
 - Ich möchte öffentliche Links erstellen können, um Dateien und Notizen teilen zu können, jedoch nur mit dem Link zugriff auf die Daten haben (somit Server weiterhin kein Knowledge über Daten)
+
+## Umzusetzende Software
 
 Die Software soll eine Smartphone-App und optional auch eine Anwendung für Desktop-Computer umfassen und über einen externen Server angebunden sein. Die Wahl der verwendeten Frameworks sind uneingeschränkt, sollen aber dem Anwendungsfall entsprechend sinnvoll eingesetzt werden und speziell auf im Bezug auf die Verschlüsselung und Zero-Knowledge-Prinzip angemessen sein.
