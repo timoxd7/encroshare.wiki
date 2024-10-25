@@ -1,0 +1,6 @@
+    - Datei hat UUID
+    - Jede Anfrage zum speichern/abfragen muss mit private-key signiert werden
+    - Server speichert index mit Datei-UUID und public-keys
+    - Jeder, der bereits eine key-pair zu der Datei hat, kann weitere hinzufügen (teilen)
+    - Für jede Datei wird ein neues key-pair erstellt
+    - Dadurch kann Server nur nachvollziehen, dass eine Datei mit UUID x-mal geteilt wurde
