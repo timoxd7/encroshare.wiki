@@ -30,3 +30,9 @@ Spezifisch sollen folgende Punkte erfüllt werden:
 ## Umzusetzende Software
 
 Die Software soll eine Smartphone-App und optional auch eine Anwendung für Desktop-Computer umfassen und über einen externen Server angebunden sein. Die Wahl der verwendeten Frameworks sind uneingeschränkt, sollen aber dem Anwendungsfall entsprechend sinnvoll eingesetzt werden und speziell auf im Bezug auf die Verschlüsselung und Zero-Knowledge-Prinzip angemessen sein.
+
+## Aufbau
+
+Die Softwarelösung soll wie folgend dargestellt einen Server umfassen, auf welchem die Daten ausschließlich verschlüsselt abgelegt werden sollen. Dazu kann eine Chat-Funktion zur direkten Kommunikation zwischen Teilnehmen implementiert werden, welche die Daten durch Direktverbindung austauscht. Die Direktverbindung muss nicht Offline funktionieren, d.h. kann davon ausgegangen werden, dass beide Teilnehmer simultan das Gerät bedienen und dabei die Funktion nutzen.
+
+![](assets/svg/Lastenheft_Grafik.drawio.svg)
