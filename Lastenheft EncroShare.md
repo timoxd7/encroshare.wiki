@@ -5,6 +5,7 @@ Die gewünschte Anwendung soll das Problem lösen, eine sichere, asynchrone und 
 ## Übersicht
 
 Spezifisch sollen folgende Punkte erfüllt werden:
+
 - Ich möchte eine Notiz vom Server laden
 - Ich möchte eine Notiz in einem eigenen Dateiformat enkodieren
 - Ich möchte eine Notiz entschlüsseln
@@ -17,13 +18,22 @@ Spezifisch sollen folgende Punkte erfüllt werden:
 - Ich möchte Dateien entschlüsseln
 - Ich möchte Dateien und Notizen einfach teilen
 - Ich möchte teile von Notizen einfach teilen
-- Ich möchte eine Cross-Platform-Anwendung auf Desktop und Smartphone
+- Ich möchte eine Cross-Platform-Anwendung auf Desktop und Smartphone (Android, iOS, Windows, Mac OS, Linux)
 - Ich möchte die Dateien und Notizen auch optional offline verfügbar haben
 - Ich möchte eine Rescue-Strategie, falls ich ein Gerät oder Schlüssel verliere
 - Ich möchte geteilte Dokumente mit anderen Personen synchronisieren, ohne diese erneut zu teilen
 - Ich möchte einen eigenen Server hosten, um zu wissen, wo meine Daten sind
 - Ich möchte andere Storage-Anbieter verwenden können (Google Drive, Nextcloud ...) um günstig oder kostenlos Daten speichern zu können
 - Ich möchte öffentliche Links erstellen können, um Dateien und Notizen teilen zu können, jedoch nur mit dem Link zugriff auf die Daten haben (somit Server weiterhin kein Knowledge über Daten)
+- Ich möchte eine hohe Performance der Anwendung und für die Ver- und Entschlüsselung nur eine bis wenige Sekunden warten müssen
+- Ich möchte gute Verschlüsselungsalgorithmen verwenden, welche mit vertretbaren Aufwand nicht ohne Schlüssel entschlüsselt werden können
+- Ich möchte eine modulare Softwarearchitektur, um die Software in Zukunft möglichst einfach auf auf weitere Anwendungsfälle erweitern zu können
+- Ich möchte eine intuitive Benutzeroberfläche, welche auch fachfremden Personen ermöglicht, die App sinnvoll zu nutzen, ohne mit Verschlüsselungsalgorithmen bereits vertraut zu sein
+- Ich möchte beim Hosting meiner Anwendung nicht an einen Cloud-Provider gebunden sein
+- Ich möchte die Daten problemlos mit einer modernen Internetverbindung auf maximaler Auslastung meiner Bandbreite laden können, ähnlich anderer Cloud-Storage provider ohne Geschwindigkeitsbegrenzung
+- Ich möchte die Services ohne Umwege (VPN, TOR, ...) im Clear-Web erreichen können
+- Ich möchte den Service immer erreichen können (ein Großteil meiner Anfragen soll korrekt behandelt und beantwortet werden)
+- Ich möchte einen Dark-Mode in meiner Anwendung
 
 ## Umzusetzende Software
 
