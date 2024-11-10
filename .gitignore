@@ -3,3 +3,6 @@
 
 # Drawio
 .$*.bkp
+
+# Mac
+.DS_Store
