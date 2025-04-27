@@ -12,11 +12,11 @@ In einem [Sammel-repository](https://github.com/timoxd7/encroshare) wurden Refer
 
 - [encroshare](https://github.com/timoxd7/encroshare)
   - Sammel-Repository zur Vereinigung von Backend, Frontend und Wiki
-- [encroshare/encroshare_backend](https://github.com/timoxd7/encroshare/encroshare_backend)
+- [encroshare/encroshare_backend](https://github.com/timoxd7/encroshare_backend)
   - Beinhaltet das git-Repository für das Backend
-- [encroshare/encroshare_frontend](https://github.com/timoxd7/encroshare/encroshare_frontend)
+- [encroshare/encroshare_frontend](https://github.com/timoxd7/encroshare_frontend)
   - Beinhaltet das git-Repository für das Frontend
-- [encroshare/encroshare.wiki](https://github.com/timoxd7/encroshare/encroshare.wiki)
+- [encroshare/encroshare.wiki](https://github.com/timoxd7/encroshare.wiki)
   - Von GitLab bereitgestelltes Wiki, als Referenz zur lokalen Editierung außerhalb der GitLab Web-GUI
 - [frontend-coverage](frontend-coverage)
   - Beinhaltet einen coverage-report in HTML-Format, wenn alle Tests (Unit-, sowie Integration-Tests) durchgeführt wurden. Jedoch mit Vorsicht zu betrachten, da alle Funktionen und Methoden markiert wurden, die während eines tests angefasst, jedoch nicht immer vollständig und nachhaltig getestet wurden.
@@ -29,7 +29,7 @@ In einem [Sammel-repository](https://github.com/timoxd7/encroshare) wurden Refer
 
 ## Binaries & Build
 
-Im jeweiligen Repository ([Frontend](https://github.com/timoxd7/encroshare/encroshare_frontend/README.md) und [Backend](https://github.com/timoxd7/encroshare/encroshare_backend/README.md)) ist eine README.md Datei, welche beschreibt, wie das jeweilige Projekt gebaut bzw. ausgeführt werden kann.
+Im jeweiligen Repository ([Frontend](https://github.com/timoxd7/encroshare_frontend/README.md) und [Backend](https://github.com/timoxd7/encroshare_backend/README.md)) ist eine README.md Datei, welche beschreibt, wie das jeweilige Projekt gebaut bzw. ausgeführt werden kann.
 
 Die App enthält unter _Einstellungen_ ein Textfeld zur Anpassung der IP/Domain des Backend-Servers. Die vorausgefüllte IP ist eine gehostete, öffentlich erreichbare Instanz des EncroShare Backends.
 
