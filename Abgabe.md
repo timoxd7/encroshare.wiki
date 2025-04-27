@@ -18,12 +18,6 @@ In einem [Sammel-repository](https://github.com/timoxd7/encroshare) wurden Refer
   - Beinhaltet das git-Repository für das Frontend
 - [encroshare/encroshare.wiki](https://github.com/timoxd7/encroshare.wiki)
   - Von GitLab bereitgestelltes Wiki, als Referenz zur lokalen Editierung außerhalb der GitLab Web-GUI
-- [frontend-coverage](frontend-coverage)
-  - Beinhaltet einen coverage-report in HTML-Format, wenn alle Tests (Unit-, sowie Integration-Tests) durchgeführt wurden. Jedoch mit Vorsicht zu betrachten, da alle Funktionen und Methoden markiert wurden, die während eines tests angefasst, jedoch nicht immer vollständig und nachhaltig getestet wurden.
-- [backend-doc-html](backend-doc-html)\*
-  - Beinhaltet die generierte Dokumentation zum Backend
-- [frontend-doc-html](frontend-doc-html)\*
-  - Beinhaltet die generierte Dokumentation zum Frontend
 
 >\* Dokumentation kann über ein Webserver gehostet werden, um u.a. die Suche zu ermöglichen (Frontend siehe [dartdoc](https://pub.dev/packages/dartdoc)). Beinhaltet jeweils die generierte Dokumentation, welche basierend auf dem Source-Code und damit verbundene Kommentare erstellt wurde und ist _keine_ vollständige, hand-geschriebene Dokumentation des gesamten Codes. Dient lediglich als Möglichkeit, API nachzuschlagen und einen groben Überblick über Schnittstellen zu erhalten.
 
